@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 02:21 JST",
+  "generated_at": "2026-11-29 10:48 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -7,34 +7,6 @@
     "search": "button-based IME-safe search"
   },
   "items": [
-    {
-      "id": "c40ded452eb1b28a",
-      "category": "NTTデータ",
-      "title": "株式会社南日本銀行地域企業とともに、鹿児島の持続可能な未来へ - NTT Data",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONi1ndklwdEl2a09XQWhQWTJnVnlqYkNuazRNNE1CWHZTb1lERDU3d2lGLU9qNkMtdXkyUWp2WlA4ajU1dGpTbDZGWElUalRNdlhLLUdfUGlmMl9xVjhPWnlHeUpsQ0VaNFhtSTZZRUZMYnpGeUFMR1F4MVJLVUZ1OA?oc=5",
-      "source": "NTT Data",
-      "published": "2026-11-27 20:40",
-      "summary": "株式会社南日本銀行地域企業とともに、鹿児島の持続可能な未来へ &nbsp;&nbsp; NTT Data",
-      "tags": [
-        "NTTデータ"
-      ],
-      "signals": [
-        "nttdata"
-      ],
-      "importance": 65,
-      "confidence": "低",
-      "why_matters": "NTTデータ関連の話題は、金融システムの安定運用と新技術活用の両立に接続しやすいです。",
-      "talk": "新技術単体ではなく、既存システム・共同センター・運用保守とどうつなぐかを話すと刺さりやすいです。",
-      "question": "新しいAI活用を検討する際、既存システムとの接続や運用面で一番気になる点はどこですか？",
-      "nttdata_angle": "NTTデータ自身の取り組みとして、金融領域での実装力・運用力・AI活用支援の文脈に直接つなげられます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 29.7,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "NTT Data"
-      ]
-    },
     {
       "id": "1e0c4d21b54d9fa0",
       "category": "メガバンク",
@@ -59,7 +31,7 @@
       "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 31.6,
+      "age_hours": 40.0,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -89,123 +61,11 @@
       "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
       "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
       "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
-      "age_hours": 34.6,
+      "age_hours": 43.1,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
         "ZDNET Japan"
-      ]
-    },
-    {
-      "id": "b81ce1a3ca976f10",
-      "category": "地銀",
-      "title": "JCB、資金管理・キャッシュフロー改善ポータル「Cashmap」の地域金融機関向け展開を拡大 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZWVFKRkNZeEYxVEZCcG9fcVRmaUhsSEwzN2dFZC12MXdHMF9hWWNNZ3hHb2ZkeHctYkljZ2NDTGo4R1pBQlBlckEtVHVnc3lJLWlJWXphdkdLMV9GQ28tWlRfRWRWUTFO?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-11-27 13:30",
-      "summary": "JCB、資金管理・キャッシュフロー改善ポータル「Cashmap」の地域金融機関向け展開を拡大 &nbsp;&nbsp; ニコニコニュース",
-      "tags": [
-        "地銀",
-        "地域金融"
-      ],
-      "signals": [
-        "regional_bank"
-      ],
-      "importance": 63,
-      "confidence": "低",
-      "why_matters": "地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。",
-      "talk": "地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。",
-      "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 36.9,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "ニコニコニュース"
-      ]
-    },
-    {
-      "id": "b912873ebdd38d74",
-      "category": "地銀",
-      "title": "マネーフォワード、中国銀行と法人ポータルの第2フェーズ開発へ - ニュースメディアVOIX",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fR1ozclIwdGNuN21DMTVNNU5oQlFVOEJ6TXRMR0pkQkZ4R0F3WHJKb2JLX04zUlRodS1YdENtU1k2S0VwbGVQdGZUM0xzYlFLbW1B?oc=5",
-      "source": "ニュースメディアVOIX",
-      "published": "2026-11-27 10:02",
-      "summary": "マネーフォワード、中国銀行と法人ポータルの第2フェーズ開発へ &nbsp;&nbsp; ニュースメディアVOIX",
-      "tags": [
-        "地銀"
-      ],
-      "signals": [],
-      "importance": 43,
-      "confidence": "低",
-      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
-      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
-      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 40.3,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "ニュースメディアVOIX"
-      ]
-    },
-    {
-      "id": "81de747f9cb02b8a",
-      "category": "地銀",
-      "title": "【地方銀行の生成ＡＩ戦略】大光銀行、全職員に閉域型生成ＡＩを導入、顧客情報の保護と業務効率化を両立へ - https://kabu-ir.com/",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DMGl6b1dtUHNNeExhQnJoa3hVclZnbHRab1J1MmZCeXhlVFdvRTNkM2FYcGdZWEhXV3k2dV9jUG4tbEZzZFI4aDZLWEpuSG5jVWd4eg?oc=5",
-      "source": "https://kabu-ir.com/",
-      "published": "2026-11-27 09:58",
-      "summary": "【地方銀行の生成ＡＩ戦略】大光銀行、全職員に閉域型生成ＡＩを導入、顧客情報の保護と業務効率化を両立へ &nbsp;&nbsp; https://kabu-ir.com/",
-      "tags": [
-        "地銀",
-        "地域金融",
-        "業務効率化"
-      ],
-      "signals": [
-        "regional_bank",
-        "operations"
-      ],
-      "importance": 77,
-      "confidence": "中",
-      "why_matters": "地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。 業務効率化は、営業店の人手不足や本部集中業務の負荷軽減に直結します。",
-      "talk": "地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。 『何を自動化するか』より先に、行員の時間をどの顧客接点に戻すかを話すと営業向けになります。",
-      "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 40.4,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "https://kabu-ir.com/"
-      ]
-    },
-    {
-      "id": "8daf81e67fd23134",
-      "category": "NTTデータ",
-      "title": "ドコモFG廣井社長に聞く「金融事業」をNTTグループの柱に育てる方策、ドコモSMTBネット銀行の口座数はドコモショップ活用で年率20％成長へ…次なるM＆Aの可能性は？ - ダイヤモンド・オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MdENpanNTWGx5WkFWSUNJOHZXV25uVTk2bFZiTTVVQUdabVQyZkZpc2o3QlY5VGN4YWNZNy1JQkFVOWxOdTZDUGJRbUw?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-27 04:20",
-      "summary": "ドコモFG廣井社長に聞く「金融事業」をNTTグループの柱に育てる方策、ドコモSMTBネット銀行の口座数はドコモショップ活用で年率20％成長へ…次なるM＆Aの可能性は？ &nbsp;&nbsp; ダイヤモンド・オンライン",
-      "tags": [
-        "NTTデータ"
-      ],
-      "signals": [],
-      "importance": 43,
-      "confidence": "低",
-      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
-      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
-      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 46.0,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "ダイヤモンド・オンライン"
       ]
     }
   ]
