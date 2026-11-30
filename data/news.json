@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 21:57 JST",
+  "generated_at": "2026-12-01 06:57 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -7,6 +7,35 @@
     "search": "button-based IME-safe search"
   },
   "items": [
+    {
+      "id": "ca9d54c2822ed5fb",
+      "category": "地銀",
+      "title": "地域金融機関向けバンキングアプリ「＃tsumuGO_mobile」に新機能追加 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sbVE1ZDJiLXJuMjQ5Z0NGR1hMOVc3RUoycndnUHZHWmEySUVPZ3dHYllFZm9NTDY0YlkwRWFvMnJjY3BMR2dDcG1FVU9yNEUxV0ZJaUZTWFNHdEhOVkJ1YWJxa3ZLLU9KakM5NFRickJHQQ?oc=5",
+      "source": "Infoseek",
+      "published": "2026-11-30 22:40",
+      "summary": "地域金融機関向けバンキングアプリ「＃tsumuGO_mobile」に新機能追加 &nbsp;&nbsp; Infoseek",
+      "tags": [
+        "地銀",
+        "地域金融"
+      ],
+      "signals": [
+        "regional_bank"
+      ],
+      "importance": 63,
+      "confidence": "低",
+      "why_matters": "地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。",
+      "talk": "地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。",
+      "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 8.3,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "Infoseek"
+      ]
+    },
     {
       "id": "d1157aa3669f1add",
       "category": "NTTデータ",
@@ -28,7 +57,7 @@
       "question": "新しいAI活用を検討する際、既存システムとの接続や運用面で一番気になる点はどこですか？",
       "nttdata_angle": "NTTデータ自身の取り組みとして、金融領域での実装力・運用力・AI活用支援の文脈に直接つなげられます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 2.5,
+      "age_hours": 11.5,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -54,7 +83,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 5.4,
+      "age_hours": 14.4,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -84,7 +113,7 @@
       "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
       "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
       "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
-      "age_hours": 7.0,
+      "age_hours": 16.0,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -114,7 +143,7 @@
       "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
       "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
       "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
-      "age_hours": 11.9,
+      "age_hours": 20.9,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
