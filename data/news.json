@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 20:30 JST",
+  "generated_at": "2026-12-06 02:44 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -8,65 +8,13 @@
   },
   "items": [
     {
-      "id": "7b5288a343d187a4",
-      "category": "地銀",
-      "title": "マネーソー、アプリへの導入事例紹介 千葉銀、大垣共立銀が登壇 - ニッキンONLINE",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YTkFQTmFOVTdMNUhnQl95ck9idF9xUDN5dTlJSi0xb1RkbDl1R19CSGlwLWtDcGtwdDF1MzNZX1U5cWZpX1pQSktsZE9HTWJGallQaDFn?oc=5",
-      "source": "ニッキンONLINE",
-      "published": "2026-12-04 19:37",
-      "summary": "マネーソー、アプリへの導入事例紹介 千葉銀、大垣共立銀が登壇 &nbsp;&nbsp; ニッキンONLINE",
-      "tags": [
-        "地銀"
-      ],
-      "signals": [],
-      "importance": 43,
-      "confidence": "低",
-      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
-      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
-      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 24.9,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "ニッキンONLINE"
-      ]
-    },
-    {
-      "id": "c262d567c3d6cab7",
-      "category": "最新AI技術",
-      "title": "2026 Microsoft Japan Partner of the Year Awardsにおいて「Financial Servicesアワード」を受賞 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6X1RMWE1PazlKeUtMVTlEcV9QZjZqUU1xMTRxUVN6Q2JjR0FSaGZmMlVkZnpmVGxqeDBhM3JjN1cxbW0tWnZzOXdKbnZXdGxjUU90UkJiLVdjUVFIdGpGVG9kUVVFZ0Q0Y3dLcXFmRG5iWFYyOGVfcQ?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-04 18:21",
-      "summary": "2026 Microsoft Japan Partner of the Year Awardsにおいて「Financial Servicesアワード」を受賞 &nbsp;&nbsp; ニコニコニュース",
-      "tags": [
-        "最新AI技術"
-      ],
-      "signals": [],
-      "importance": 35,
-      "confidence": "低",
-      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
-      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
-      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 26.2,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "ニコニコニュース"
-      ]
-    },
-    {
-      "id": "735796900d3837f5",
+      "id": "545f491aa5e76295",
       "category": "NTTデータ",
-      "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい (ITmedia NEWS) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2oyMHVQSzdaMGh4QmpKeUFYWlI1anAwUUVySTVfQm9rV3pKd2hpQklEbnZCVmNOVFQ0amtTTnVHMmo3MlliMHk3R3Y4U05BbWNvVjI4QUJPbkJlWnhZdVc4RjFfVHBSMmhlRnBDVGt4aTlHbWFyWTRndVhWaVAyRmUtc2RzcXhJVkdJTlNR?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-04 16:00",
-      "summary": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい (ITmedia NEWS) &nbsp;&nbsp; Yahoo!ニュース",
+      "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BOG9CNlh3dUFBTlV2QUVYd3BpRHl1RTk1ZFFIZFp5N2VJOUF3OWtOa1VzdGFSaWxoMm9yWDVMTHh5XzRUeTNKZHhUbWhtTWJGVHRBYzZaZzNHSzRfUmw3TmtCaFVpeng3SVE?oc=5",
+      "source": "ITmedia",
+      "published": "2026-12-04 15:59",
+      "summary": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい &nbsp;&nbsp; ITmedia",
       "tags": [
         "NTTデータ"
       ],
@@ -80,22 +28,47 @@
       "question": "新しいAI活用を検討する際、既存システムとの接続や運用面で一番気になる点はどこですか？",
       "nttdata_angle": "NTTデータ自身の取り組みとして、金融領域での実装力・運用力・AI活用支援の文脈に直接つなげられます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 28.5,
+      "age_hours": 34.8,
       "is_recent": true,
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "related_sources": [
-        "Yahoo!ニュース",
         "ITmedia"
       ]
     },
     {
-      "id": "d82fc716d99e82d2",
+      "id": "db18b989a87ca381",
       "category": "地銀",
-      "title": "りそな、地域金融と連携強化 - 下野新聞社",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XTHZKbWlZVmtSb1k0bTRiUklaeHEzbGpuZHJkSzVuelN3bm0xSElabW8taDUxMGhyN2ZXdjZVSVA4MWlyQXlxTEJ4Y1BHeUtKMmxaTnZ2QnFTTG8?oc=5",
-      "source": "下野新聞社",
+      "title": "百五銀、事務量調査全面見直し ペーパーレス化に対応 - ニッキンONLINE",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQRF9meVBKSWRQNWZkV3hUMGluV3o0VmZ2NXBwc0ZQTDRseFU3Sm5Yd1FiZm5vVHI5Zy1odWp1T21mMFpjcGx2Y2R4dnBCNkdKYmZNQ3l3?oc=5",
+      "source": "ニッキンONLINE",
+      "published": "2026-12-04 14:00",
+      "summary": "百五銀、事務量調査全面見直し ペーパーレス化に対応 &nbsp;&nbsp; ニッキンONLINE",
+      "tags": [
+        "地銀"
+      ],
+      "signals": [],
+      "importance": 43,
+      "confidence": "低",
+      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
+      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
+      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 36.7,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "ニッキンONLINE"
+      ]
+    },
+    {
+      "id": "d118c65a47e61762",
+      "category": "地銀",
+      "title": "りそな、地域金融と連携強化 - 京都新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Cem1XNjVmeHZna25SVjF5Mi11cW1naS04Z3J3QnBpa29KR2ZYU0JiR1NDRDB4SmZpRkJkcDlKSmFpSlVsT0YyRTloSlBzZ0RaMnE1akh3RTg?oc=5",
+      "source": "京都新聞デジタル",
       "published": "2026-12-04 13:45",
-      "summary": "りそな、地域金融と連携強化 &nbsp;&nbsp; 下野新聞社",
+      "summary": "りそな、地域金融と連携強化 &nbsp;&nbsp; 京都新聞デジタル",
       "tags": [
         "地銀",
         "地域金融"
@@ -110,11 +83,11 @@
       "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 30.8,
+      "age_hours": 37.0,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
-        "下野新聞社"
+        "京都新聞デジタル"
       ]
     },
     {
@@ -139,7 +112,7 @@
       "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 33.1,
+      "age_hours": 39.3,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -165,7 +138,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 35.1,
+      "age_hours": 41.3,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -191,7 +164,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 38.0,
+      "age_hours": 44.2,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -222,7 +195,7 @@
       "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 39.5,
+      "age_hours": 45.7,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -250,11 +223,37 @@
       "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 39.5,
+      "age_hours": 45.7,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
         "日経ビジネス電子版"
+      ]
+    },
+    {
+      "id": "37be61adcb823ddb",
+      "category": "地銀",
+      "title": "銀行窓口からDX人材へ 三十三FG、NEC派遣で行員育成 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GRFNfMHo2UnUtOTQ0X2JnbHh0OUVwWmxqNWF1UUtZaHA2YzRRcmEzaGp2RFlqdGp1c0VBcTVEQ3B5T2twZk1XVzJab2FfdWFvVVNNdGRJdDJHT0JYVlVvWldndGxxUGxISkdGZA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-04 05:00",
+      "summary": "銀行窓口からDX人材へ 三十三FG、NEC派遣で行員育成 &nbsp;&nbsp; 日本経済新聞",
+      "tags": [
+        "地銀"
+      ],
+      "signals": [],
+      "importance": 43,
+      "confidence": "低",
+      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
+      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
+      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 45.7,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "日本経済新聞"
       ]
     },
     {
@@ -279,7 +278,7 @@
       "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 39.7,
+      "age_hours": 45.9,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
