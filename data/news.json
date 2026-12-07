@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 11:12 JST",
+  "generated_at": "2026-12-07 21:41 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -8,13 +8,96 @@
   },
   "items": [
     {
-      "id": "653c09c103944e0a",
+      "id": "5e256fb2a5e572f4",
+      "category": "最新AI技術",
+      "title": "First Recon AI、Plug and Play Japanのアクセラレータープログラム「Winter 2027 Batch」に採択 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aMU5zYmZRZGQ0SG1iTVV4ZDRTUjBDS0hKZVh6VnlHYVp4TmVSN0RPaW9hbVJEMlI3SnBZalhCOXpkT09KeURwRWIteWJ5UlNsN2ttRXFKSmVlZFFmUEJtV3NwQTBKZw?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-07 19:30",
+      "summary": "First Recon AI、Plug and Play Japanのアクセラレータープログラム「Winter 2027 Batch」に採択 &nbsp;&nbsp; ニコニコニュース",
+      "tags": [
+        "最新AI技術"
+      ],
+      "signals": [],
+      "importance": 35,
+      "confidence": "低",
+      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
+      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
+      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 2.2,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "ニコニコニュース"
+      ]
+    },
+    {
+      "id": "8d96a587ec4e8fcd",
       "category": "地銀",
-      "title": "地域銀、9行が高専生採用 四国銀は初、肥後銀3人 - ニッキンONLINE",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qWGpjbXFJbTlyblM3bE1uRm9CZTFPT3VxeXh6aE9RZG9tcDY5SE4tVVZTQ0VWRmNneC1lVHV1bk04bXJpQXBxSmR4b3l4X2Noc3p2LWRR?oc=5",
+      "title": "【更新】日銀利上げで注目の「地方銀行株」、ここから伸びる7銘柄をAIが特定 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QQWJZWHB4SmlrMUxrUlFiQW9ITE5RTTE5am0wMnNOV1RwUUZQNU5ST0FUS1dDb0NWOHQ2dzJwdEhwbTVpMFd6ak42RVZKVmZ0V294eVl5d3g1TDMwT2FoSnl3UTE5VDhIMTdoM1dLX3A?oc=5",
+      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "published": "2026-12-07 16:49",
+      "summary": "【更新】日銀利上げで注目の「地方銀行株」、ここから伸びる7銘柄をAIが特定 &nbsp;&nbsp; Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "tags": [
+        "地銀",
+        "地域金融",
+        "ガバナンス"
+      ],
+      "signals": [
+        "regional_bank",
+        "governance"
+      ],
+      "importance": 75,
+      "confidence": "中",
+      "why_matters": "地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。 金融庁・日銀・ガバナンスの話題は、AIやDXの前提条件として役員層にも話しやすいテーマです。",
+      "talk": "地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。 便利さだけではなく、利用ルール・監査・説明責任まで含めて話すと信頼感が出ます。",
+      "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
+      "age_hours": 4.9,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
+      ]
+    },
+    {
+      "id": "867c2e46ba362c09",
+      "category": "最新AI技術",
+      "title": "百五銀、AI-OCRで相続人確認 戸籍読み取って関係図を自動作成 - ニッキンONLINE",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qNWZ2cHF5dkk0ZjBvX1c2cmp1Q2tQNTZqckpRVGtuV21wNHpldDRXOE1CN3VmaGpGRDgzeWRYek9GLXJWTWx6cHZNZldLOUp0eXdjR0Nn?oc=5",
       "source": "ニッキンONLINE",
-      "published": "2026-12-06 04:50",
-      "summary": "地域銀、9行が高専生採用 四国銀は初、肥後銀3人 &nbsp;&nbsp; ニッキンONLINE",
+      "published": "2026-12-07 16:17",
+      "summary": "百五銀、AI-OCRで相続人確認 戸籍読み取って関係図を自動作成 &nbsp;&nbsp; ニッキンONLINE",
+      "tags": [
+        "最新AI技術"
+      ],
+      "signals": [],
+      "importance": 35,
+      "confidence": "低",
+      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
+      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
+      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 5.4,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "ニッキンONLINE"
+      ]
+    },
+    {
+      "id": "750bbb3bfe21bfc4",
+      "category": "地銀",
+      "title": "ふくおかFGがWallet+の組込み提供開始 沖縄銀行へ導入 - ニュースメディアVOIX",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wc3B3dWNSNDM3OTBzSVJmX2tRWVFuRkdXWE1DQzl5U2M2SXRodDVtTGNvdTY0ZHBSNmJjb3VHUjVMc2pyYVBpWHo2SDA3TnZEdC13?oc=5",
+      "source": "ニュースメディアVOIX",
+      "published": "2026-12-07 15:11",
+      "summary": "ふくおかFGがWallet+の組込み提供開始 沖縄銀行へ導入 &nbsp;&nbsp; ニュースメディアVOIX",
       "tags": [
         "地銀"
       ],
@@ -26,11 +109,41 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 30.4,
+      "age_hours": 6.5,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
-        "ニッキンONLINE"
+        "ニュースメディアVOIX"
+      ]
+    },
+    {
+      "id": "53b2a3bfc60e5ed7",
+      "category": "最新AI技術",
+      "title": "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始 - アットプレス",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tZlcxMU1KdHF3R1BVbUs4VUNBd3FSSWdHb2ZNSDNRVDkxUERwaDhWdDdLa0tXa1ZRYXR3Q3FkaGdIb3lDU19wYnN1bVdLd2s?oc=5",
+      "source": "アットプレス",
+      "published": "2026-12-07 11:30",
+      "summary": "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始 &nbsp;&nbsp; アットプレス",
+      "tags": [
+        "最新AI技術",
+        "生成AI",
+        "AI活用"
+      ],
+      "signals": [
+        "generative_ai"
+      ],
+      "importance": 53,
+      "confidence": "低",
+      "why_matters": "生成AIは、行内文書検索・稟議ドラフト・本部照会・営業資料作成など、地銀の人手不足対策に直結しやすいテーマです。",
+      "talk": "生成AIを『全社導入』ではなく、まず低リスクな行内業務から試す話にすると現実感が出ます。",
+      "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
+      "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
+      "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
+      "age_hours": 10.2,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "アットプレス"
       ]
     },
     {
@@ -39,7 +152,7 @@
       "title": "三菱UFJ銀行・三菱UFJインフォメーションテクノロジー・レッドハット・日本IBM、AI駆動型開発による金融システム変革に向けた戦略的パートナーシップを締結 - ThinkIT",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xQ2xpZlZQU0lOOVdzeVl2VHFEdVBwZnV5TUw5ak1SQjdFenEwbVF6eEZReENCQmVoQzNyRng4U1pYclR0Uld1RXQ1VQ?oc=5",
       "source": "ThinkIT",
-      "published": "2026-12-05 14:55",
+      "published": "2026-12-06 12:31",
       "summary": "三菱UFJ銀行・三菱UFJインフォメーションテクノロジー・レッドハット・日本IBM、AI駆動型開発による金融システム変革に向けた戦略的パートナーシップを締結 &nbsp;&nbsp; ThinkIT",
       "tags": [
         "メガバンク"
@@ -54,7 +167,7 @@
       "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 44.3,
+      "age_hours": 33.2,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
