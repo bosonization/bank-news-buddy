@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 21:41 JST",
+  "generated_at": "2026-12-08 07:29 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -26,7 +26,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 2.2,
+      "age_hours": 12.0,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -57,7 +57,7 @@
       "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
-      "age_hours": 4.9,
+      "age_hours": 14.7,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -83,7 +83,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 5.4,
+      "age_hours": 15.2,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -91,39 +91,13 @@
       ]
     },
     {
-      "id": "750bbb3bfe21bfc4",
-      "category": "地銀",
-      "title": "ふくおかFGがWallet+の組込み提供開始 沖縄銀行へ導入 - ニュースメディアVOIX",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wc3B3dWNSNDM3OTBzSVJmX2tRWVFuRkdXWE1DQzl5U2M2SXRodDVtTGNvdTY0ZHBSNmJjb3VHUjVMc2pyYVBpWHo2SDA3TnZEdC13?oc=5",
-      "source": "ニュースメディアVOIX",
-      "published": "2026-12-07 15:11",
-      "summary": "ふくおかFGがWallet+の組込み提供開始 沖縄銀行へ導入 &nbsp;&nbsp; ニュースメディアVOIX",
-      "tags": [
-        "地銀"
-      ],
-      "signals": [],
-      "importance": 43,
-      "confidence": "低",
-      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
-      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
-      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 6.5,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "ニュースメディアVOIX"
-      ]
-    },
-    {
-      "id": "53b2a3bfc60e5ed7",
+      "id": "4c30a94fbe821ec5",
       "category": "最新AI技術",
-      "title": "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始 - アットプレス",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tZlcxMU1KdHF3R1BVbUs4VUNBd3FSSWdHb2ZNSDNRVDkxUERwaDhWdDdLa0tXa1ZRYXR3Q3FkaGdIb3lDU19wYnN1bVdLd2s?oc=5",
-      "source": "アットプレス",
+      "title": "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNUEk4cFY3el90cFBJS0w2M25wMjhFdlBwUS1YSVFBLXJxZ25oQV8wUS03bU5qelF1QjhqMFdUNFNLSUtSNlFBaGt4M3Z3Y0VsZHgtazY3aUV0VmYwQlFYU1ZLSWU5WGpxbHc?oc=5",
+      "source": "PR TIMES",
       "published": "2026-12-07 11:30",
-      "summary": "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始 &nbsp;&nbsp; アットプレス",
+      "summary": "JAPAN AI、CONOCと共同開発した建設業向けAIエージェント「ミツモリAI」「ブザイAI」を提供開始 &nbsp;&nbsp; PR TIMES",
       "tags": [
         "最新AI技術",
         "生成AI",
@@ -139,11 +113,11 @@
       "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
       "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
       "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
-      "age_hours": 10.2,
+      "age_hours": 20.0,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
-        "アットプレス"
+        "PR TIMES"
       ]
     },
     {
@@ -167,7 +141,7 @@
       "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 33.2,
+      "age_hours": 43.0,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
