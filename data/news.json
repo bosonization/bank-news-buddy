@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 09:31 JST",
+  "generated_at": "2026-12-14 18:17 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -7,6 +7,61 @@
     "search": "button-based IME-safe search"
   },
   "items": [
+    {
+      "id": "80a4c41071cd3ffc",
+      "category": "最新AI技術",
+      "title": "JAPAN AI、「STUDIO App 活用応援キャンペーン 26/27」を実施 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KS0xJVUNTcXhhVEYzTWMzRnF0V1ZObnFQVDRoR0FRRGxkZlhCSmMyT1d4dDRuaXkxYnRWNzliS0tLbjcyb1JnLVBKTnFncHZnOXJVZUpyc3pMa01Xd1E4UlU2N3cxZDBRdFE?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-14 13:00",
+      "summary": "JAPAN AI、「STUDIO App 活用応援キャンペーン 26/27」を実施 &nbsp;&nbsp; PR TIMES",
+      "tags": [
+        "最新AI技術"
+      ],
+      "signals": [],
+      "importance": 35,
+      "confidence": "低",
+      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
+      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
+      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 5.3,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "PR TIMES"
+      ]
+    },
+    {
+      "id": "cf6a56c92fd7a2ce",
+      "category": "地銀",
+      "title": "GX、AI、半導体で大きく変わる北海道に強力な地域金融連携、道内20信金と北洋銀・道銀が全国初の会議体設立 - リアルエコノミー",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GSTdBaTFDelNwcjNsNktQZTBNRHlqaHAyUE81dnNUQUI4bzZzeDQwOXZaeDZkTEphZzRrLU1Eem1MU2xoakR6ZnlxMHhCZ21B?oc=5",
+      "source": "リアルエコノミー",
+      "published": "2026-12-14 09:30",
+      "summary": "GX、AI、半導体で大きく変わる北海道に強力な地域金融連携、道内20信金と北洋銀・道銀が全国初の会議体設立 &nbsp;&nbsp; リアルエコノミー",
+      "tags": [
+        "地銀",
+        "地域金融"
+      ],
+      "signals": [
+        "regional_bank"
+      ],
+      "importance": 63,
+      "confidence": "低",
+      "why_matters": "地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。",
+      "talk": "地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。",
+      "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 8.8,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "リアルエコノミー"
+      ]
+    },
     {
       "id": "0ac4fb2ed70ec404",
       "category": "地銀",
@@ -29,7 +84,7 @@
       "question": "地域の加盟店支援として、決済データ活用や販促支援のニーズはありますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 24.9,
+      "age_hours": 33.7,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
