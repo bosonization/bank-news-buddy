@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 18:17 JST",
+  "generated_at": "2026-12-15 03:33 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -7,6 +7,62 @@
     "search": "button-based IME-safe search"
   },
   "items": [
+    {
+      "id": "963a2fe21cfe1d9a",
+      "category": "最新AI技術",
+      "title": "テクノブラッド、韓国のAI企業SECERN AI（シソンAI）と日本における独占パートナーシップ契約を締結 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TdXpUX1RGc3NRS0prRWVtVHZaOFY4MlhjVUlXZ1F6ejhaTU1pb3hLS0lsRGVtemRuNWZsUEN3SHhRV3JxWE9sMkw4cnZBelNKOG1INmFGa0twMmZGSTU2NzZjRWlNdnN5?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-14 23:00",
+      "summary": "テクノブラッド、韓国のAI企業SECERN AI（シソンAI）と日本における独占パートナーシップ契約を締結 &nbsp;&nbsp; ニコニコニュース",
+      "tags": [
+        "最新AI技術"
+      ],
+      "signals": [],
+      "importance": 35,
+      "confidence": "低",
+      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
+      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
+      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 4.6,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "ニコニコニュース"
+      ]
+    },
+    {
+      "id": "ffc783657d9803e8",
+      "category": "地銀",
+      "title": "富山第一銀行、システム開発のソリューション・ワンを子会社化 中小企業のDX支援を強化 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BNVVaV3huLVpPVTBFWnlOYzRNUFJyVThIbEhBMzFHVzAtWHlfUUU4QlVleDQtbWMxZjk5eFJiMFhUZ1gtUUVOcU1rajlsaWpRQlFYQ1BNUXM3Q3I5Z2d6Tk1EUGdpXzBWejVZWnBHMGd6NWdy?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-14 20:35",
+      "summary": "富山第一銀行、システム開発のソリューション・ワンを子会社化 中小企業のDX支援を強化 &nbsp;&nbsp; BigGo ファイナンス",
+      "tags": [
+        "地銀",
+        "融資",
+        "法人営業"
+      ],
+      "signals": [
+        "lending"
+      ],
+      "importance": 56,
+      "confidence": "低",
+      "why_matters": "融資・法人営業・取引先支援は、地銀の収益力と地域貢献の両面で会話しやすいテーマです。",
+      "talk": "AIやデータ活用を、融資審査そのものではなく、企業理解・面談準備・提案精度向上から話すと入りやすいです。",
+      "question": "法人営業で、面談前の企業理解や提案準備にもっと時間を使えると効果が出そうですか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 7.0,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "BigGo ファイナンス"
+      ]
+    },
     {
       "id": "80a4c41071cd3ffc",
       "category": "最新AI技術",
@@ -26,11 +82,41 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 5.3,
+      "age_hours": 14.6,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
         "PR TIMES"
+      ]
+    },
+    {
+      "id": "46d1725949226194",
+      "category": "最新AI技術",
+      "title": "NEC、金融機関向けに「第3回 NEC金融モダナイゼーションセミナー」を開催 - イザ！",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tU0VrVmE0VkwxQlpVTjRIbk9HNHdfUDRoSjJZRnA1VGxseEZ6eGZpZk1tdk9TX01IdUxVU3ZVNTVfNkJOclNCeUFGeHJqMmlyWFVtRXRXTS10Z2g5UFItM1pKRy02UFl0V0NtbExUaWJLY0ZsMllqcEN3?oc=5",
+      "source": "イザ！",
+      "published": "2026-12-14 11:00",
+      "summary": "NEC、金融機関向けに「第3回 NEC金融モダナイゼーションセミナー」を開催 &nbsp;&nbsp; イザ！",
+      "tags": [
+        "最新AI技術",
+        "勘定系",
+        "システム更改"
+      ],
+      "signals": [
+        "core_banking"
+      ],
+      "importance": 51,
+      "confidence": "低",
+      "why_matters": "勘定系・基幹系の話題は、安定運用、柔軟性、コスト、将来の拡張性をセットで話せます。",
+      "talk": "基幹系は『変える/変えない』ではなく、周辺業務から柔軟性を高める選択肢として話せます。",
+      "question": "次期システム更改を考える場合、安定運用・コスト・柔軟性のうち、今一番重い論点はどれですか？",
+      "nttdata_angle": "共同センター、勘定系周辺、クラウド/モダナイゼーションの論点としてNTTデータの金融基盤知見に接続できます。",
+      "risk_note": "基幹系は可用性、移行リスク、ベンダーロックイン、長期コストの確認が必要です。",
+      "age_hours": 16.6,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "イザ！"
       ]
     },
     {
@@ -55,11 +141,39 @@
       "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 8.8,
+      "age_hours": 18.1,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
         "リアルエコノミー"
+      ]
+    },
+    {
+      "id": "49fe4872cd6df4ce",
+      "category": "メガバンク",
+      "title": "三菱UFJ銀行・三菱UFJインフォメーションテクノロジー・レッドハット・日本IBM、AI駆動型開発による金融システム変革に向けた戦略的パートナーシップを締結 - ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xQ2xpZlZQU0lOOVdzeVl2VHFEdVBwZnV5TUw5ak1SQjdFenEwbVF6eEZReENCQmVoQzNyRng4U1pYclR0Uld1RXQ1VQ?oc=5",
+      "source": "ThinkIT",
+      "published": "2026-12-14 00:02",
+      "summary": "三菱UFJ銀行・三菱UFJインフォメーションテクノロジー・レッドハット・日本IBM、AI駆動型開発による金融システム変革に向けた戦略的パートナーシップを締結 &nbsp;&nbsp; ThinkIT",
+      "tags": [
+        "メガバンク"
+      ],
+      "signals": [
+        "megabank"
+      ],
+      "importance": 49,
+      "confidence": "低",
+      "why_matters": "メガバンクの先行事例は、地銀で真似しやすい領域と難しい領域を分けて話せます。",
+      "talk": "『大手行だからできる』で終わらせず、地銀なら小さく始めるならどこか、という切り口が使えます。",
+      "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 27.5,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "ThinkIT"
       ]
     },
     {
@@ -84,7 +198,7 @@
       "question": "地域の加盟店支援として、決済データ活用や販促支援のニーズはありますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 33.7,
+      "age_hours": 43.0,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
