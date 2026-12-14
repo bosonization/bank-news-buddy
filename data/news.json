@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 02:01 JST",
+  "generated_at": "2026-12-14 09:31 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -29,40 +29,11 @@
       "question": "地域の加盟店支援として、決済データ活用や販促支援のニーズはありますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 17.4,
+      "age_hours": 24.9,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
         "ニッキンONLINE"
-      ]
-    },
-    {
-      "id": "d24ec1fb58c59419",
-      "category": "地銀",
-      "title": "地域金融機関のネットワークを活かした農山漁村の課題解決の実現 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QeEJxOGhsTXozSXVEV05ydnZySVA3Y0FURDJqSXR5TVJCMGEtakgyMGZVRWhuUWlnZXp5cHdJZHdibV8yRDBIdjlzYlR5SzlDMWJPMkN6TmwxeXB3dXlHUzIwbGhmRXRJVXZLUW9zYw?oc=5",
-      "source": "山陽新聞",
-      "published": "2026-12-12 04:43",
-      "summary": "地域金融機関のネットワークを活かした農山漁村の課題解決の実現 &nbsp;&nbsp; 山陽新聞",
-      "tags": [
-        "地銀",
-        "地域金融"
-      ],
-      "signals": [
-        "regional_bank"
-      ],
-      "importance": 63,
-      "confidence": "低",
-      "why_matters": "地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。",
-      "talk": "地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。",
-      "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 45.3,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "山陽新聞"
       ]
     }
   ]
