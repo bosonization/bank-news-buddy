@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 09:48 JST",
+  "generated_at": "2026-12-26 18:26 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -7,6 +7,62 @@
     "search": "button-based IME-safe search"
   },
   "items": [
+    {
+      "id": "80e6054284157336",
+      "category": "その他",
+      "title": "AIサイバー攻撃の9割が直近3カ月に集中か、銀行が標的に｜米銀幹部は「24時間の停止で取り付け騒ぎ」を警戒 - CRYPTO TIMES",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BZ2RGSi1ETEw2Mld3TTNsbGRRaEhiT2RpazMtRXllN2M3NHJONldrYzVHR2VRRWl5Z0dWYWFveERXU2xPYkI3LVlmVi1jMTAzNUlKN3BLNU9aZjBLNXVxOTJORmtLakQxd2VuSG0zRTBpM3pnWkhIeXowRQ?oc=5",
+      "source": "CRYPTO TIMES",
+      "published": "2026-12-26 12:18",
+      "summary": "AIサイバー攻撃の9割が直近3カ月に集中か、銀行が標的に｜米銀幹部は「24時間の停止で取り付け騒ぎ」を警戒 &nbsp;&nbsp; CRYPTO TIMES",
+      "tags": [
+        "その他",
+        "サイバー",
+        "リスク管理"
+      ],
+      "signals": [
+        "cyber"
+      ],
+      "importance": 51,
+      "confidence": "低",
+      "why_matters": "サイバーは地銀自身のリスクだけでなく、地域企業からの相談テーマにもなりやすいです。",
+      "talk": "不正送金やフィッシング対策を、取引先支援・顧客保護・行員教育の話に広げられます。",
+      "question": "最近、取引先企業からセキュリティや不正送金に関する相談は増えていますか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "不安を煽らず、体制整備・訓練・顧客周知の論点として話すのが安全です。",
+      "age_hours": 6.1,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "CRYPTO TIMES"
+      ]
+    },
+    {
+      "id": "cc8e3beed34b805d",
+      "category": "地銀",
+      "title": "マネーフォワードエックスがJCB・オリコ・中国銀行と資本業務提携契約を締結 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03TGZDdmxSUmg2U0RKMmNmZFFYSWRFX2xvdmktcElobVg1Y2c1ODRGTjhDLVZzVmR0MTdwUEtKb21qUEVSWEFEck1EQ0xwSkZjVzdWVWxoSlphZjVXbk5kTkJXXzNkYV9j?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-26 03:45",
+      "summary": "マネーフォワードエックスがJCB・オリコ・中国銀行と資本業務提携契約を締結 &nbsp;&nbsp; ニコニコニュース",
+      "tags": [
+        "地銀"
+      ],
+      "signals": [],
+      "importance": 43,
+      "confidence": "低",
+      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
+      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
+      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 14.7,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "ニコニコニュース"
+      ]
+    },
     {
       "id": "d7472c0ec30e5631",
       "category": "地銀",
@@ -26,7 +82,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 14.1,
+      "age_hours": 22.7,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -57,72 +113,11 @@
       "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
       "nttdata_angle": "NTTデータ自身の取り組みとして、金融領域での実装力・運用力・AI活用支援の文脈に直接つなげられます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 16.3,
+      "age_hours": 24.9,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
         "ニッキンONLINE"
-      ]
-    },
-    {
-      "id": "bc0109614544f971",
-      "category": "地銀",
-      "title": "なくせ金融不祥事 金融庁・財務省が信金・信組などへの検査大幅増強 - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0TWRxb0xWcGRNbVNPRUN6STFiMGROMzNGbkNmYmJaT19Ocjc3R044d254bkJfSUxLeWQxY3BzYWg3YUR5UGlEdkxWa242aGVFaWd5MG12Qkg3OFRnVjNxTUdhVnRnS1E?oc=5",
-      "source": "朝日新聞",
-      "published": "2026-12-25 17:20",
-      "summary": "なくせ金融不祥事 金融庁・財務省が信金・信組などへの検査大幅増強 &nbsp;&nbsp; 朝日新聞",
-      "tags": [
-        "地銀",
-        "地域金融",
-        "ガバナンス"
-      ],
-      "signals": [
-        "regional_bank",
-        "governance"
-      ],
-      "importance": 75,
-      "confidence": "中",
-      "why_matters": "地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。 金融庁・日銀・ガバナンスの話題は、AIやDXの前提条件として役員層にも話しやすいテーマです。",
-      "talk": "地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。 便利さだけではなく、利用ルール・監査・説明責任まで含めて話すと信頼感が出ます。",
-      "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
-      "age_hours": 16.5,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "朝日新聞"
-      ]
-    },
-    {
-      "id": "48b73b90eb5632dc",
-      "category": "メガバンク",
-      "title": "【みずほFG】銀行AI活用、次は「規程とガバナンス」 - グッドウェイ",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhS2s4Tl9PSk4zMGFLTXNiX3RhdmV1cU9WSjhNOTR3ZElSZUxfZm16Nm0tRzVpX2duUm1TMFIzYzVSVnlBQ1N3TUE0MFo?oc=5",
-      "source": "グッドウェイ",
-      "published": "2026-12-25 16:37",
-      "summary": "【みずほFG】銀行AI活用、次は「規程とガバナンス」 &nbsp;&nbsp; グッドウェイ",
-      "tags": [
-        "メガバンク",
-        "ガバナンス"
-      ],
-      "signals": [
-        "megabank",
-        "governance"
-      ],
-      "importance": 61,
-      "confidence": "中",
-      "why_matters": "メガバンクの先行事例は、地銀で真似しやすい領域と難しい領域を分けて話せます。 金融庁・日銀・ガバナンスの話題は、AIやDXの前提条件として役員層にも話しやすいテーマです。",
-      "talk": "『大手行だからできる』で終わらせず、地銀なら小さく始めるならどこか、という切り口が使えます。 便利さだけではなく、利用ルール・監査・説明責任まで含めて話すと信頼感が出ます。",
-      "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
-      "age_hours": 17.2,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "グッドウェイ"
       ]
     },
     {
@@ -144,7 +139,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 17.4,
+      "age_hours": 26.1,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -152,13 +147,13 @@
       ]
     },
     {
-      "id": "769e050c2125728d",
+      "id": "5d387598ea5b1127",
       "category": "地銀",
-      "title": "マネーフォワードエックスがJCB・オリコ・中国銀行と資本業務提携契約を締結 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkZThjZXZ3X3ZEQ01sSHVqanRYcHY4NEhEbkd3QnZRT0FpUDZKdnMtVnN2YmF0eTVuMFhIeVJDNThPN01XemhxcHpLcVI5dTA2ejlERlEtMmxlc3NmaDJKOXh0c3pEV19kNTI0?oc=5",
+      "title": "JCB、マネーフォワードエックスと資本業務提携 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BR0FmRHJCRzFSWEtSV0NQSnY5dmZYd21VRFFObE5rcDFiNC1iZ3czQ2FHeTFBdURBeFpkaDlCcW5HU3pHRFp1SDZjNHByUXNkbWwybktGTi0wekNhdXNvSzNrbVpLVVRyVVVn?oc=5",
       "source": "PR TIMES",
       "published": "2026-12-25 16:00",
-      "summary": "マネーフォワードエックスがJCB・オリコ・中国銀行と資本業務提携契約を締結 &nbsp;&nbsp; PR TIMES",
+      "summary": "JCB、マネーフォワードエックスと資本業務提携 &nbsp;&nbsp; PR TIMES",
       "tags": [
         "地銀"
       ],
@@ -170,7 +165,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 17.8,
+      "age_hours": 26.4,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -179,14 +174,14 @@
     },
     {
       "id": "4f75d1b1324d1f94",
-      "category": "地銀",
+      "category": "その他",
       "title": "金融庁、27年度予算364億円 サイバー対策に48億円 - ニッキンONLINE",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TU01TbXZ4ODg4NjR1MEp5UUplYnhkd0pnNnpVZXpZOUpycGtsOGFWajN4SkpMT1VuVHZ5VVliMmFLWlRUNjFJX191Q1ZvdlYtTGoyV2hB?oc=5",
       "source": "ニッキンONLINE",
       "published": "2026-12-25 15:31",
       "summary": "金融庁、27年度予算364億円 サイバー対策に48億円 &nbsp;&nbsp; ニッキンONLINE",
       "tags": [
-        "地銀",
+        "その他",
         "サイバー",
         "リスク管理",
         "ガバナンス"
@@ -195,14 +190,14 @@
         "cyber",
         "governance"
       ],
-      "importance": 71,
+      "importance": 63,
       "confidence": "中",
       "why_matters": "サイバーは地銀自身のリスクだけでなく、地域企業からの相談テーマにもなりやすいです。 金融庁・日銀・ガバナンスの話題は、AIやDXの前提条件として役員層にも話しやすいテーマです。",
       "talk": "不正送金やフィッシング対策を、取引先支援・顧客保護・行員教育の話に広げられます。 便利さだけではなく、利用ルール・監査・説明責任まで含めて話すと信頼感が出ます。",
       "question": "最近、取引先企業からセキュリティや不正送金に関する相談は増えていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "不安を煽らず、体制整備・訓練・顧客周知の論点として話すのが安全です。 規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
-      "age_hours": 18.3,
+      "age_hours": 26.9,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -232,7 +227,7 @@
       "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
       "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
       "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
-      "age_hours": 20.8,
+      "age_hours": 29.4,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -261,41 +256,11 @@
       "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 21.8,
+      "age_hours": 30.4,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
         "ITmedia"
-      ]
-    },
-    {
-      "id": "7bda81d3850cacec",
-      "category": "最新AI技術",
-      "title": "Cognition（コグニション） AI Japan日本法人社長 兼ゼネラルマネージャー・正井拓己が語る「自律型AIエージェントでエンジニアと日本企業の未来を」 - マイナビニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PaThWS2ljMUNoel9fUnE4VUN0cnAxTk95VWtPWkJxczhTZ3JnQTFqc1Z0WkFSVWZaeElUVld6SHJVUkVYZlVHZkt6ckd5QjA5Wi00MFloQ3ZDWkkzMWVmbEhkSnF1Wk1y?oc=5",
-      "source": "マイナビニュース",
-      "published": "2026-12-25 11:30",
-      "summary": "Cognition（コグニション） AI Japan日本法人社長 兼ゼネラルマネージャー・正井拓己が語る「自律型AIエージェントでエンジニアと日本企業の未来を」 &nbsp;&nbsp; マイナビニュース",
-      "tags": [
-        "最新AI技術",
-        "生成AI",
-        "AI活用"
-      ],
-      "signals": [
-        "generative_ai"
-      ],
-      "importance": 53,
-      "confidence": "低",
-      "why_matters": "生成AIは、行内文書検索・稟議ドラフト・本部照会・営業資料作成など、地銀の人手不足対策に直結しやすいテーマです。",
-      "talk": "生成AIを『全社導入』ではなく、まず低リスクな行内業務から試す話にすると現実感が出ます。",
-      "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
-      "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
-      "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
-      "age_hours": 22.3,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "マイナビニュース"
       ]
     },
     {
@@ -323,7 +288,7 @@
       "question": "最近、取引先企業からセキュリティや不正送金に関する相談は増えていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "不安を煽らず、体制整備・訓練・顧客周知の論点として話すのが安全です。 規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
-      "age_hours": 25.7,
+      "age_hours": 34.3,
       "is_recent": true,
       "duplicate_count": 2,
       "related_sources": [
@@ -356,7 +321,7 @@
       "question": "最近、取引先企業からセキュリティや不正送金に関する相談は増えていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "不安を煽らず、体制整備・訓練・顧客周知の論点として話すのが安全です。 規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
-      "age_hours": 25.8,
+      "age_hours": 34.4,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -388,7 +353,7 @@
       "question": "最近、取引先企業からセキュリティや不正送金に関する相談は増えていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "不安を煽らず、体制整備・訓練・顧客周知の論点として話すのが安全です。 規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
-      "age_hours": 26.1,
+      "age_hours": 34.7,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -416,103 +381,11 @@
       "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 27.8,
+      "age_hours": 36.4,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
         "JBpress"
-      ]
-    },
-    {
-      "id": "6281ad5b96e9205f",
-      "category": "メガバンク",
-      "title": "MUFG、法人向けデジタル金融サービス「BizMO」開始へ。口座・カード情報を一元管理し業務効率化を支援 - AIsmiley",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VOGpPbnVTSkQxQVZpMkdHQndIU01aTW9HR01hbWw2c0ZZR2dyVkNXVG8zYW81V2ZUaXBoamJnU2dYVHZVZ0l3MHVPT3k4MXpHelRMVUJza2JiVjQyb1lIVl9aa1lXMjhRZnc?oc=5",
-      "source": "AIsmiley",
-      "published": "2026-12-24 18:12",
-      "summary": "MUFG、法人向けデジタル金融サービス「BizMO」開始へ。口座・カード情報を一元管理し業務効率化を支援 &nbsp;&nbsp; AIsmiley",
-      "tags": [
-        "メガバンク",
-        "業務効率化"
-      ],
-      "signals": [
-        "megabank",
-        "operations"
-      ],
-      "importance": 63,
-      "confidence": "中",
-      "why_matters": "メガバンクの先行事例は、地銀で真似しやすい領域と難しい領域を分けて話せます。 業務効率化は、営業店の人手不足や本部集中業務の負荷軽減に直結します。",
-      "talk": "『大手行だからできる』で終わらせず、地銀なら小さく始めるならどこか、という切り口が使えます。 『何を自動化するか』より先に、行員の時間をどの顧客接点に戻すかを話すと営業向けになります。",
-      "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 39.6,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "AIsmiley"
-      ]
-    },
-    {
-      "id": "17acc976673a84d5",
-      "category": "地銀",
-      "title": "【地域金融とAIエージェントの展望】事業性評価への活用の可能性 企業目利きの高度化に期待 - ニッキンONLINE",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EemhfdXpDNzdFOHNZTjJTb0RhQmg5bEYzZmU0QlVqcEk3R29OZzR0d09VaEhaZmJrY2FuYXRlSFg2WFZfMUlYQVUtMEh6Q0RiVjZhdzBsRDJyRG1jdnZYVg?oc=5",
-      "source": "ニッキンONLINE",
-      "published": "2026-12-24 11:20",
-      "summary": "【地域金融とAIエージェントの展望】事業性評価への活用の可能性 企業目利きの高度化に期待 &nbsp;&nbsp; ニッキンONLINE",
-      "tags": [
-        "地銀",
-        "生成AI",
-        "AI活用",
-        "地域金融"
-      ],
-      "signals": [
-        "generative_ai",
-        "regional_bank"
-      ],
-      "importance": 93,
-      "confidence": "中",
-      "why_matters": "生成AIは、行内文書検索・稟議ドラフト・本部照会・営業資料作成など、地銀の人手不足対策に直結しやすいテーマです。 地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。",
-      "talk": "生成AIを『全社導入』ではなく、まず低リスクな行内業務から試す話にすると現実感が出ます。 地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。",
-      "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
-      "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
-      "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
-      "age_hours": 46.5,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "ニッキンONLINE"
-      ]
-    },
-    {
-      "id": "363a69369b4f87b7",
-      "category": "最新AI技術",
-      "title": "OpenText、2027年のAIエージェントとテクノロジーに関する4つの予測を発表 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Rd0NRV0JMdGNXM0EySjVZNWxfbzQ2czl4OUhLX3BXVFVlN0taa1VPMXRBbDRHbV90ZmNuNGgxa2JzSk51czgxejcyREtjTDNsdldjdWpaV2FkMTRGVnZCVFE1YUFyVnB4eXk4?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-24 11:00",
-      "summary": "OpenText、2027年のAIエージェントとテクノロジーに関する4つの予測を発表 &nbsp;&nbsp; PR TIMES",
-      "tags": [
-        "最新AI技術",
-        "生成AI",
-        "AI活用"
-      ],
-      "signals": [
-        "generative_ai"
-      ],
-      "importance": 53,
-      "confidence": "低",
-      "why_matters": "生成AIは、行内文書検索・稟議ドラフト・本部照会・営業資料作成など、地銀の人手不足対策に直結しやすいテーマです。",
-      "talk": "生成AIを『全社導入』ではなく、まず低リスクな行内業務から試す話にすると現実感が出ます。",
-      "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
-      "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
-      "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
-      "age_hours": 46.8,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "PR TIMES"
       ]
     }
   ]
