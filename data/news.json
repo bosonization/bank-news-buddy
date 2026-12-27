@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 18:49 JST",
+  "generated_at": "2026-12-28 00:51 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -8,44 +8,13 @@
   },
   "items": [
     {
-      "id": "6d1b8e4424508ad3",
-      "category": "NTTデータ",
-      "title": "ローカルLLM環境を利用した金融システム開発向け生成AI活用を検証 | 株式会社NTTデータ先端技術 - 株式会社NTTデータ先端技術",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MN3JsSl84Y2UwWnIzMTRoLUZ5ejlOMnF3WVhrbWRZRTEyWDBOclhON3F2clk3M3ZDNkFUZmJhRTRHSnVHR2s2UHdWeU5fV0Z5djM4UmtuTDY0ZUY1eWRMdDJZR1kzdHdwbHhydw?oc=5",
-      "source": "株式会社NTTデータ先端技術",
-      "published": "2026-12-25 21:28",
-      "summary": "ローカルLLM環境を利用した金融システム開発向け生成AI活用を検証 | 株式会社NTTデータ先端技術 &nbsp;&nbsp; 株式会社NTTデータ先端技術",
-      "tags": [
-        "NTTデータ",
-        "生成AI",
-        "AI活用"
-      ],
-      "signals": [
-        "generative_ai",
-        "nttdata"
-      ],
-      "importance": 95,
-      "confidence": "中",
-      "why_matters": "生成AIは、行内文書検索・稟議ドラフト・本部照会・営業資料作成など、地銀の人手不足対策に直結しやすいテーマです。 NTTデータ関連の話題は、金融システムの安定運用と新技術活用の両立に接続しやすいです。",
-      "talk": "生成AIを『全社導入』ではなく、まず低リスクな行内業務から試す話にすると現実感が出ます。 新技術単体ではなく、既存システム・共同センター・運用保守とどうつなぐかを話すと刺さりやすいです。",
-      "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
-      "nttdata_angle": "NTTデータ自身の取り組みとして、金融領域での実装力・運用力・AI活用支援の文脈に直接つなげられます。",
-      "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
-      "age_hours": 45.4,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "株式会社NTTデータ先端技術"
-      ]
-    },
-    {
-      "id": "d7472c0ec30e5631",
+      "id": "cde0a5574000b8a3",
       "category": "地銀",
-      "title": "◎マネーフォワード子会社、ＪＣＢなど３社と資本業務提携 - 時事通信ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fVTBPaW1YRHlVZmtWUjByWml3N3k4R3NWTUpVSnZ4UkhZX2x3Mi1sS243XzQtamFrd2ozN1k1c3kzTjJBV2R5dVhDSXZqUEdlWUN5anJlS2dhVkJiR3c?oc=5",
-      "source": "時事通信ニュース",
-      "published": "2026-12-25 19:44",
-      "summary": "◎マネーフォワード子会社、ＪＣＢなど３社と資本業務提携 &nbsp;&nbsp; 時事通信ニュース",
+      "title": "JCB、マネーフォワードエックス株32.2％取得へ―中小向け資金管理サービスを強化 - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jWndwc25BekgzMy1YQ2E0bzVFNnFRMkEzWFp2TkwyRHpCQXkzQlJsSURyWHE2VjV1U3VpVDV0TFBZZWxYMDd1aUs4aTVRNzh4VlVFNm43LTVfbkIzUDdv?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-28 00:02",
+      "summary": "JCB、マネーフォワードエックス株32.2％取得へ―中小向け資金管理サービスを強化 &nbsp;&nbsp; ライブドアニュース",
       "tags": [
         "地銀"
       ],
@@ -57,11 +26,11 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 47.1,
+      "age_hours": 0.8,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
-        "時事通信ニュース"
+        "ライブドアニュース"
       ]
     }
   ]
