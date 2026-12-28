@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 19:52 JST",
+  "generated_at": "2026-12-29 04:45 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -7,6 +7,37 @@
     "search": "button-based IME-safe search"
   },
   "items": [
+    {
+      "id": "111b2c1ac09d3c01",
+      "category": "地銀",
+      "title": "金融庁、九州地銀7行のシステム共同化計画を認定 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83emx4RUJLa0FJVzU5WEl0SVVMcUk2MWdnVzNZUkFJOVJwcTJUUUs3bUdEN1ZvcFFxd25OeUxXYWQ0ZG5ZNTlWRUREcFRjbWplRHQ3aHVUTWM1bjg4Mml2Q3BfZlctOWdhNFRkUQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-28 20:08",
+      "summary": "金融庁、九州地銀7行のシステム共同化計画を認定 &nbsp;&nbsp; 日本経済新聞",
+      "tags": [
+        "地銀",
+        "地域金融",
+        "ガバナンス"
+      ],
+      "signals": [
+        "regional_bank",
+        "governance"
+      ],
+      "importance": 75,
+      "confidence": "中",
+      "why_matters": "地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。 金融庁・日銀・ガバナンスの話題は、AIやDXの前提条件として役員層にも話しやすいテーマです。",
+      "talk": "地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。 便利さだけではなく、利用ルール・監査・説明責任まで含めて話すと信頼感が出ます。",
+      "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
+      "age_hours": 8.6,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "日本経済新聞"
+      ]
+    },
     {
       "id": "0c404a9851b29ba6",
       "category": "地銀",
@@ -32,7 +63,7 @@
       "question": "最近、取引先企業からセキュリティや不正送金に関する相談は増えていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "不安を煽らず、体制整備・訓練・顧客周知の論点として話すのが安全です。 規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
-      "age_hours": 0.8,
+      "age_hours": 9.7,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -58,7 +89,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 12.5,
+      "age_hours": 21.4,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -88,72 +119,11 @@
       "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
       "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
       "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
-      "age_hours": 17.0,
+      "age_hours": 25.9,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
         "ビジネス+IT"
-      ]
-    },
-    {
-      "id": "fa9a32799ed9f3a7",
-      "category": "メガバンク",
-      "title": "3メガバンク、米最新AI「ミュトス」月内利用へ サイバー防御で政府間交渉が結実 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HZ0NTNGJsSFdZOENaalAtWV9za29rS2ZnYmYxRmNPbkZrSVJ6c2dCSmdyV0lfdE1NSnlYSmRpT21aVEtPdmZPbW9ZQVJUZU1jVUpGUG95VW5sNVl1WHRR?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-27 23:52",
-      "summary": "3メガバンク、米最新AI「ミュトス」月内利用へ サイバー防御で政府間交渉が結実 &nbsp;&nbsp; BigGo ファイナンス",
-      "tags": [
-        "メガバンク",
-        "サイバー",
-        "リスク管理"
-      ],
-      "signals": [
-        "megabank",
-        "cyber"
-      ],
-      "importance": 65,
-      "confidence": "中",
-      "why_matters": "メガバンクの先行事例は、地銀で真似しやすい領域と難しい領域を分けて話せます。 サイバーは地銀自身のリスクだけでなく、地域企業からの相談テーマにもなりやすいです。",
-      "talk": "『大手行だからできる』で終わらせず、地銀なら小さく始めるならどこか、という切り口が使えます。 不正送金やフィッシング対策を、取引先支援・顧客保護・行員教育の話に広げられます。",
-      "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "不安を煽らず、体制整備・訓練・顧客周知の論点として話すのが安全です。",
-      "age_hours": 20.0,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "BigGo ファイナンス"
-      ]
-    },
-    {
-      "id": "f7c70e42f6dc8b93",
-      "category": "地銀",
-      "title": "米銀行、AIの台頭で直面する「時間との戦い」 サイバー攻撃の高速化から預金守る - CNN.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9obnZRUkpKS3lnQk9lYnAwdGJ6V0J5VnlzTzBvZHpTOWxPR21UNmdaVGZZeml5WW5Ia2pDLVZBdzlrT1Rja3FBMEs2OVZrMjI5Z2c?oc=5",
-      "source": "CNN.co.jp",
-      "published": "2026-12-27 17:21",
-      "summary": "米銀行、AIの台頭で直面する「時間との戦い」 サイバー攻撃の高速化から預金守る &nbsp;&nbsp; CNN.co.jp",
-      "tags": [
-        "地銀",
-        "サイバー",
-        "リスク管理"
-      ],
-      "signals": [
-        "cyber"
-      ],
-      "importance": 59,
-      "confidence": "低",
-      "why_matters": "サイバーは地銀自身のリスクだけでなく、地域企業からの相談テーマにもなりやすいです。",
-      "talk": "不正送金やフィッシング対策を、取引先支援・顧客保護・行員教育の話に広げられます。",
-      "question": "最近、取引先企業からセキュリティや不正送金に関する相談は増えていますか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "不安を煽らず、体制整備・訓練・顧客周知の論点として話すのが安全です。",
-      "age_hours": 26.5,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "CNN.co.jp"
       ]
     }
   ]
