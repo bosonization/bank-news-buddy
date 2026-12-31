@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 01:48 JST",
+  "generated_at": "2026-12-31 10:27 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -7,6 +7,32 @@
     "search": "button-based IME-safe search"
   },
   "items": [
+    {
+      "id": "dcbd232c4d63dcff",
+      "category": "地銀",
+      "title": "「止めない金融」転換点、システム被害最小へ侵入前提の対策急務 - ニッキンONLINE",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ua3BTRkl0Q0t6RTc1Q0dMdUl3bGJ1Z1VJV3NRallwcWtZN1Y3NEU4dzRRZHAwTWJZeDFlLVBQSFQwbHYwbmIxSHJoRzQ3TC1vRWViY0Zn?oc=5",
+      "source": "ニッキンONLINE",
+      "published": "2026-12-31 04:50",
+      "summary": "「止めない金融」転換点、システム被害最小へ侵入前提の対策急務 &nbsp;&nbsp; ニッキンONLINE",
+      "tags": [
+        "地銀"
+      ],
+      "signals": [],
+      "importance": 43,
+      "confidence": "低",
+      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
+      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
+      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 5.6,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "ニッキンONLINE"
+      ]
+    },
     {
       "id": "49fe4872cd6df4ce",
       "category": "メガバンク",
@@ -28,7 +54,7 @@
       "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 5.2,
+      "age_hours": 13.9,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -54,7 +80,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 12.2,
+      "age_hours": 20.9,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -80,101 +106,11 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 29.5,
+      "age_hours": 38.2,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
         "PR TIMES"
-      ]
-    },
-    {
-      "id": "1cf62a425e24cc15",
-      "category": "地銀",
-      "title": "金融庁、地域金融9機関の基幹系システム共同化計画を認定 - Tokyo Brief",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeHl3dmhmVG1PYmVVd1dXTTR0dkQtamlMYXdlR09jdE4teXY4eEE0MG1UbDNqXzUyVm5vbG1UUUxhWnhQR2hQM3FIYTctM2U2bWQ5NmM3U0FUYWZmMkpfc2hoQUpKeHo2TTg2MWVqYXNjQjRkRlR4RFdIYXI1QWJXdXF5dW1EOFJrOTQ2UmVKek9lUnpNeFl2NGEtdw?oc=5",
-      "source": "Tokyo Brief",
-      "published": "2026-12-29 05:52",
-      "summary": "金融庁、地域金融9機関の基幹系システム共同化計画を認定 &nbsp;&nbsp; Tokyo Brief",
-      "tags": [
-        "地銀",
-        "地域金融",
-        "勘定系",
-        "システム更改",
-        "ガバナンス"
-      ],
-      "signals": [
-        "regional_bank",
-        "core_banking",
-        "governance"
-      ],
-      "importance": 91,
-      "confidence": "中",
-      "why_matters": "地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。 勘定系・基幹系の話題は、安定運用、柔軟性、コスト、将来の拡張性をセットで話せます。",
-      "talk": "地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。 基幹系は『変える/変えない』ではなく、周辺業務から柔軟性を高める選択肢として話せます。",
-      "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
-      "nttdata_angle": "共同センター、勘定系周辺、クラウド/モダナイゼーションの論点としてNTTデータの金融基盤知見に接続できます。",
-      "risk_note": "基幹系は可用性、移行リスク、ベンダーロックイン、長期コストの確認が必要です。 規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
-      "age_hours": 43.9,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "Tokyo Brief"
-      ]
-    },
-    {
-      "id": "1c8bde9a041a1910",
-      "category": "最新AI技術",
-      "title": "AIエージェントの使いこなし方、企業が競う コスト管理や暴走防止 - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pX1otdURaal95a2JOajVEaTI0czFzY0UxZGdGWnhZdHZpS3FPQlRJWXUydHR2Z0RhR0t5UktaRW1tTm5ROURDWmkxU2NqOExMWTNZQkdkOGZ5SVhMVTZLbGszR2FXdEtqM3dCcA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-29 05:00",
-      "summary": "AIエージェントの使いこなし方、企業が競う コスト管理や暴走防止 &nbsp;&nbsp; 日本経済新聞",
-      "tags": [
-        "最新AI技術",
-        "生成AI",
-        "AI活用"
-      ],
-      "signals": [
-        "generative_ai"
-      ],
-      "importance": 53,
-      "confidence": "低",
-      "why_matters": "生成AIは、行内文書検索・稟議ドラフト・本部照会・営業資料作成など、地銀の人手不足対策に直結しやすいテーマです。",
-      "talk": "生成AIを『全社導入』ではなく、まず低リスクな行内業務から試す話にすると現実感が出ます。",
-      "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
-      "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
-      "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
-      "age_hours": 44.8,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "日本経済新聞"
-      ]
-    },
-    {
-      "id": "bc79f5a40889bcae",
-      "category": "メガバンク",
-      "title": "【写真・画像】三菱ＵＦＪも中小向け金融 デジタル活用、ＡＩで助言 | | 全国のニュース - 佐賀新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yN2lBQ1dXdHZXOTBHNFB4blNjU2toRUtDNEdiSEZSUjZZbHFENThmSDlvVTFkU2J6Ry1JVXh0ZUxFZjBoVDdkekVTbXd6NHI1eUVFR09KemJUeGhDM2MxXzNzU1Y?oc=5",
-      "source": "佐賀新聞",
-      "published": "2026-12-29 02:19",
-      "summary": "【写真・画像】三菱ＵＦＪも中小向け金融 デジタル活用、ＡＩで助言 | | 全国のニュース &nbsp;&nbsp; 佐賀新聞",
-      "tags": [
-        "メガバンク"
-      ],
-      "signals": [],
-      "importance": 35,
-      "confidence": "低",
-      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
-      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
-      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 47.5,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "佐賀新聞"
       ]
     }
   ]
