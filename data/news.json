@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 19:12 JST",
+  "generated_at": "2027-01-01 01:58 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -26,7 +26,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 14.4,
+      "age_hours": 21.1,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -54,7 +54,7 @@
       "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 22.6,
+      "age_hours": 29.4,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -80,7 +80,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 29.6,
+      "age_hours": 36.4,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -88,29 +88,33 @@
       ]
     },
     {
-      "id": "4ca9796c05e20089",
-      "category": "NTTデータ",
-      "title": "Money Forward X、ＮＴＴデータと共同開発した「法人・個人事業主向けポータルサイト」を広島銀行へ導入 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tRUNiWVBRczc1ZEdFTWNUNDVrY2tweWluQzFZVUR5Vm5sRThRUjFYOEJMbEVTY0szUlE5TURpZlNxZXpDZE9MWGluSkFCTDAxVklUV195bnc3amZ2cV9NZVdRcVdrU0NtLUtr?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-29 20:17",
-      "summary": "Money Forward X、ＮＴＴデータと共同開発した「法人・個人事業主向けポータルサイト」を広島銀行へ導入 &nbsp;&nbsp; PR TIMES",
+      "id": "7b92969d959d97af",
+      "category": "最新AI技術",
+      "title": "【導入から本番運用へ】AIエージェント、「導入8割・実装3割」のギャップを読み解く - ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sZHppcGNqQjUzQmFFbTRrX0ZCV2gzcVZuYkNRTjV5WjdZUDB4M25UdmttV2NuTk9YQTUtbzJ3VkcyY08zalM4N3FuUQ?oc=5",
+      "source": "ThinkIT",
+      "published": "2026-12-30 07:52",
+      "summary": "【導入から本番運用へ】AIエージェント、「導入8割・実装3割」のギャップを読み解く &nbsp;&nbsp; ThinkIT",
       "tags": [
-        "NTTデータ"
+        "最新AI技術",
+        "生成AI",
+        "AI活用"
       ],
-      "signals": [],
-      "importance": 43,
+      "signals": [
+        "generative_ai"
+      ],
+      "importance": 53,
       "confidence": "低",
-      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
-      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
-      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 46.9,
+      "why_matters": "生成AIは、行内文書検索・稟議ドラフト・本部照会・営業資料作成など、地銀の人手不足対策に直結しやすいテーマです。",
+      "talk": "生成AIを『全社導入』ではなく、まず低リスクな行内業務から試す話にすると現実感が出ます。",
+      "question": "生成AIを試すなら、営業店事務・本部照会・法人営業支援のどこが最初に効果が出そうですか？",
+      "nttdata_angle": "生成AIを金融機関で安全に使うためのガバナンス、業務設計、システム連携の支援文脈に接続できます。",
+      "risk_note": "個人情報、機密情報、回答根拠、ログ管理、利用ルールの整備が論点です。",
+      "age_hours": 42.1,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
-        "PR TIMES"
+        "ThinkIT"
       ]
     }
   ]
