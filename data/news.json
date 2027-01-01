@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 19:42 JST",
+  "generated_at": "2027-01-02 02:05 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -7,6 +7,40 @@
     "search": "button-based IME-safe search"
   },
   "items": [
+    {
+      "id": "c3d5a871f0956889",
+      "category": "地銀",
+      "title": "金融庁が地域金融9機関のシステム共同化計画を初認定 コスト削減と中小企業支援へ - liv-plus.jp",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43NTFlc2VSMWN3VUd4cTZFczZkMWdLNl83THFKaHA4YVQzeFZRZ040R2RYUjIxdnZrMDBQNGFNSERMRGZ1NjA4c2M5VWkxZw?oc=5",
+      "source": "liv-plus.jp",
+      "published": "2027-01-01 18:04",
+      "summary": "金融庁が地域金融9機関のシステム共同化計画を初認定 コスト削減と中小企業支援へ &nbsp;&nbsp; liv-plus.jp",
+      "tags": [
+        "地銀",
+        "地域金融",
+        "融資",
+        "法人営業",
+        "ガバナンス"
+      ],
+      "signals": [
+        "regional_bank",
+        "lending",
+        "governance"
+      ],
+      "importance": 88,
+      "confidence": "中",
+      "why_matters": "地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。 融資・法人営業・取引先支援は、地銀の収益力と地域貢献の両面で会話しやすいテーマです。",
+      "talk": "地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。 AIやデータ活用を、融資審査そのものではなく、企業理解・面談準備・提案精度向上から話すと入りやすいです。",
+      "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
+      "age_hours": 8.0,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "liv-plus.jp"
+      ]
+    },
     {
       "id": "3fb2c62bbef01212",
       "category": "メガバンク",
@@ -30,7 +64,7 @@
       "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 13.8,
+      "age_hours": 20.1,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -56,7 +90,7 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 38.9,
+      "age_hours": 45.3,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
