@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 10:47 JST",
+  "generated_at": "2027-01-02 18:54 JST",
   "version": "v3-ops-ready-search-dedupe-freshness",
   "policy": {
     "recent_days": 2,
@@ -7,6 +7,35 @@
     "search": "button-based IME-safe search"
   },
   "items": [
+    {
+      "id": "9534efbd9d58745e",
+      "category": "地銀",
+      "title": "津山博恒・第二地方銀行協会会長 「地域の持続的発展に向けた貢献力強化」 - ニッキンONLINE",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FQVFnbi1JVzdDQ0o1MWtUcGFUM1N0cVNrMkx3ZlJCSjZROGxISFBpTDREcmFEUFJEcUFDTXhwdHFYV1ZtQ3dtY0VDcXpFWVpuRG9WcE53?oc=5",
+      "source": "ニッキンONLINE",
+      "published": "2027-01-02 13:00",
+      "summary": "津山博恒・第二地方銀行協会会長 「地域の持続的発展に向けた貢献力強化」 &nbsp;&nbsp; ニッキンONLINE",
+      "tags": [
+        "地銀",
+        "地域金融"
+      ],
+      "signals": [
+        "regional_bank"
+      ],
+      "importance": 63,
+      "confidence": "低",
+      "why_matters": "地域金融機関ならではの営業店事務、取引先支援、少人数運営の効率化に接続しやすい話題です。",
+      "talk": "地銀の文脈では、コスト削減だけでなく『地域企業への支援力をどう上げるか』に置き換えると会話が広がります。",
+      "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
+      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
+      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
+      "age_hours": 5.9,
+      "is_recent": true,
+      "duplicate_count": 1,
+      "related_sources": [
+        "ニッキンONLINE"
+      ]
+    },
     {
       "id": "a7c45d76be94cb7d",
       "category": "地銀",
@@ -29,7 +58,7 @@
       "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 6.0,
+      "age_hours": 14.1,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -58,7 +87,7 @@
       "question": "AIやデータ活用を進めるうえで、現場利用ルールと監査対応のどちらが先に課題になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
-      "age_hours": 6.0,
+      "age_hours": 14.1,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -92,7 +121,7 @@
       "question": "御行では、地域企業支援・営業店事務・本部業務のどこが一番ボトルネックになっていますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "規制・監督の話は、断定せずに元資料確認を前提にするのが安全です。",
-      "age_hours": 16.7,
+      "age_hours": 24.8,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -122,7 +151,7 @@
       "question": "メガバンクの取り組みを見て、御行でまず横展開しやすい業務はどこだと思われますか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 28.8,
+      "age_hours": 37.0,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
@@ -148,37 +177,11 @@
       "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
       "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
       "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 29.1,
+      "age_hours": 37.2,
       "is_recent": true,
       "duplicate_count": 1,
       "related_sources": [
         "山陽新聞"
-      ]
-    },
-    {
-      "id": "72e7196de264c515",
-      "category": "地銀",
-      "title": "戦略17分野に挑む、次代の成長へ官民総力戦 - ニッキンONLINE",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSZ0JmbGxYYVo4SE9tOWUtSWExS1Jac3JmcDF0ZmtZUktxYjVTd1VMbU5tazgzdkJlbXAyZF9zNHVKX29TT2EtOVVwRXVnc1RjaVJJU01B?oc=5",
-      "source": "ニッキンONLINE",
-      "published": "2027-01-01 04:50",
-      "summary": "戦略17分野に挑む、次代の成長へ官民総力戦 &nbsp;&nbsp; ニッキンONLINE",
-      "tags": [
-        "地銀"
-      ],
-      "signals": [],
-      "importance": 43,
-      "confidence": "低",
-      "why_matters": "地銀のお客様と、業務効率化・リスク管理・地域金融DXのどれかに接続して会話化できます。",
-      "talk": "記事の結論だけでなく、『御行ならどの業務に置き換えられるか』に変換すると会話が広がります。",
-      "question": "御行では、このテーマを検討する場合、営業店・本部・システム部門のどこが最初の論点になりそうですか？",
-      "nttdata_angle": "NTTデータ文脈では、既存システムの安定運用を守りながら、AI・データ活用・業務効率化を段階導入する話に接続できます。",
-      "risk_note": "事実確認は元記事を確認し、導入可否ではなく論点整理として話すのが安全です。",
-      "age_hours": 30.0,
-      "is_recent": true,
-      "duplicate_count": 1,
-      "related_sources": [
-        "ニッキンONLINE"
       ]
     }
   ]
